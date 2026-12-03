@@ -1,0 +1,235 @@
+========================================================================
+NOTICE BOARD ORGANIZER - SUMMARY REPORT
+Smart Local Notice Management System
+========================================================================
+Generated Date : 26-11-2026 06:43:10
+
+SUMMARY STATISTICS
+------------------------------------------------------------------------
+Total Notices    : 40
+Active Notices   : 17
+Upcoming Notices : 13
+Expired Notices  : 10
+Expiring <= 3d   : 5
+
+CATEGORY STATISTICS
+------------------------------------------------------------------------
+  Academic           : 7
+  Examination        : 6
+  Events             : 6
+  Placement          : 6
+  Administration     : 6
+  Holiday            : 4
+  General            : 5
+
+PRIORITY STATISTICS
+------------------------------------------------------------------------
+  Low                : 11
+  Medium             : 14
+  High               : 10
+  Critical           : 5
+
+NOTICE RECORDS
+------------------------------------------------------------------------
+[N001] Mid Semester Examination
+  Category    : Examination | Priority: High | Status: ACTIVE
+  Dates       : 21-11-2026 -> 01-12-2026
+  Description : Mid semester examinations for B.Tech and M.Tech programs will begin from Monday in Main Academic Block halls A1-A8.
+
+[N002] End Semester Practical Schedule
+  Category    : Examination | Priority: Critical | Status: ACTIVE
+  Dates       : 23-11-2026 -> 28-11-2026
+  Description : Department laboratory practical and viva-voce timetable has been released. Report 20 minutes before your slot with lab records.
+
+[N003] Hall Ticket Download Window
+  Category    : Examination | Priority: Critical | Status: ACTIVE
+  Dates       : 19-11-2026 -> 27-11-2026
+  Description : Students must download and verify their signed examination admit cards from the student portal before the deadline.
+
+[N004] Revaluation & Answer Script Review
+  Category    : Examination | Priority: Medium | Status: UPCOMING
+  Dates       : 30-11-2026 -> 14-12-2026
+  Description : Applications for supplementary paper revaluation and photocopy requests are open at the Examination Cell counter.
+
+[N005] Supplementary Exam Fee Submission
+  Category    : Examination | Priority: High | Status: EXPIRED
+  Dates       : 04-11-2026 -> 18-11-2026
+  Description : Last date for submitting backlog and supplementary examination registration fees without late penalty.
+
+[N006] Internal Assessment Marks Verification
+  Category    : Examination | Priority: Medium | Status: EXPIRED
+  Dates       : 08-11-2026 -> 22-11-2026
+  Description : Faculty advisors have published internal continuous evaluation scores. Discrepancies must be reported before final locking.
+
+[N007] Spring Semester Course Registration
+  Category    : Academic | Priority: High | Status: UPCOMING
+  Dates       : 01-12-2026 -> 16-12-2026
+  Description : Online elective and core course registration portal opens for all continuing undergraduate and postgraduate cohorts.
+
+[N008] Project Phase-I Synopsis Submission
+  Category    : Academic | Priority: High | Status: ACTIVE
+  Dates       : 22-11-2026 -> 29-11-2026
+  Description : Final year teams must submit signed two-page capstone project synopses to their respective department coordinators.
+
+[N009] Central Library Extended Study Hours
+  Category    : Academic | Priority: Low | Status: ACTIVE
+  Dates       : 16-11-2026 -> 10-12-2026
+  Description : Central Library reading halls will remain open until 11:30 PM on weekdays and Saturdays throughout the assessment period.
+
+[N010] Guest Lecture on Edge AI Systems
+  Category    : Academic | Priority: Medium | Status: UPCOMING
+  Dates       : 28-11-2026 -> 05-12-2026
+  Description : Department of Computer Science hosts Dr. Kavita Rao for a technical seminar on low-power neural inference in Auditorium B.
+
+[N011] Attendance Shortage Condonation Notice
+  Category    : Academic | Priority: Critical | Status: ACTIVE
+  Dates       : 20-11-2026 -> 02-12-2026
+  Description : Students with 65%-74% attendance due to medical reasons must submit supporting hospital certificates to the Dean Academic office.
+
+[N012] Research Paper Writing Workshop
+  Category    : Academic | Priority: Low | Status: UPCOMING
+  Dates       : 06-12-2026 -> 12-12-2026
+  Description : Two-day hands-on LaTeX and IEEE citation formatting workshop for postgraduate scholars and final-year honors students.
+
+[N013] Academic Calendar Orientation Briefing
+  Category    : Academic | Priority: Medium | Status: EXPIRED
+  Dates       : 22-10-2026 -> 01-11-2026
+  Description : First-year induction and department curriculum walkthrough completed in Seminar Hall 1.
+
+[N014] Campus Placement Drive: NovaTech
+  Category    : Placement | Priority: Critical | Status: ACTIVE
+  Dates       : 24-11-2026 -> 04-12-2026
+  Description : NovaTech Systems is hiring Software Engineer trainees (2027 batch). Eligible CSE, IT, and ECE students must register online.
+
+[N015] Resume Review & Mock Interview Clinic
+  Category    : Placement | Priority: High | Status: ACTIVE
+  Dates       : 25-11-2026 -> 07-12-2026
+  Description : Training & Placement Cell is conducting one-on-one portfolio and DSA mock interviews with alumni mentors.
+
+[N016] Summer Internship Stipend Program
+  Category    : Placement | Priority: High | Status: UPCOMING
+  Dates       : 29-11-2026 -> 20-12-2026
+  Description : Applications invited for 10-week industrial R&D internships at partner cloud and semiconductor labs.
+
+[N017] Aptitude Assessment Readiness Test
+  Category    : Placement | Priority: Medium | Status: EXPIRED
+  Dates       : 12-11-2026 -> 24-11-2026
+  Description : Mandatory diagnostic quantitative and verbal reasoning test for pre-final year placement pool students.
+
+[N018] Pre-Placement Talk: FinCore Analytics
+  Category    : Placement | Priority: Medium | Status: UPCOMING
+  Dates       : 03-12-2026 -> 11-12-2026
+  Description : Corporate briefing on Data Analyst and Quantitative Developer roles, compensation structure, and selection rounds.
+
+[N019] LinkedIn & GitHub Portfolio Audit
+  Category    : Placement | Priority: Low | Status: EXPIRED
+  Dates       : 29-10-2026 -> 11-11-2026
+  Description : Career services team will review technical project repositories and documentation standards.
+
+[N020] Annual TechFest CodeSprint 2026
+  Category    : Events | Priority: High | Status: ACTIVE
+  Dates       : 22-11-2026 -> 08-12-2026
+  Description : 24-hour campus hackathon and hardware expo at the Innovation Pavilion. Teams of 2 to 4 members may register.
+
+[N021] Inter-Departmental Sports Meet
+  Category    : Events | Priority: Medium | Status: UPCOMING
+  Dates       : 02-12-2026 -> 18-12-2026
+  Description : Registrations open for athletics, badminton, chess, and football tournaments at the University Sports Complex.
+
+[N022] Cultural Evening & Music Showcase
+  Category    : Events | Priority: Low | Status: UPCOMING
+  Dates       : 27-11-2026 -> 06-12-2026
+  Description : Auditions for classical, contemporary band, and theater clubs ahead of the winter cultural gala.
+
+[N023] Open Source Contribution Day
+  Category    : Events | Priority: Low | Status: EXPIRED
+  Dates       : 10-11-2026 -> 20-11-2026
+  Description : Campus developer club workshop covering Git workflows, issue triage, and first pull requests.
+
+[N024] Robotics Club Drone Demo
+  Category    : Events | Priority: Medium | Status: ACTIVE
+  Dates       : 24-11-2026 -> 28-11-2026
+  Description : Live autonomous quadcopter navigation trial on the central quadrangle lawn at 4:30 PM.
+
+[N025] Alumni Homecoming Panel
+  Category    : Events | Priority: Medium | Status: UPCOMING
+  Dates       : 10-12-2026 -> 24-12-2026
+  Description : Distinguished graduates share career lessons across product engineering, civil services, and startups.
+
+[N026] Campus ID Card Smart Renewal
+  Category    : Administration | Priority: Medium | Status: ACTIVE
+  Dates       : 18-11-2026 -> 06-12-2026
+  Description : Students and staff with damaged or older NFC badges must visit the Admin Block Ground Floor desk for free replacement.
+
+[N027] Hostel Wi-Fi Infrastructure Upgrade
+  Category    : Administration | Priority: High | Status: ACTIVE
+  Dates       : 25-11-2026 -> 27-11-2026
+  Description : Scheduled fiber router maintenance across Hostels B and C from 1:00 AM to 4:00 AM. Brief connectivity drops expected.
+
+[N028] Tuition & Hostel Fee Payment Portal
+  Category    : Administration | Priority: Critical | Status: UPCOMING
+  Dates       : 28-11-2026 -> 21-12-2026
+  Description : Even-semester fee payment window via NEFT/UPI challan is active. Retain transaction receipts for verification.
+
+[N029] Scholarship Document Verification
+  Category    : Administration | Priority: High | Status: ACTIVE
+  Dates       : 14-11-2026 -> 30-11-2026
+  Description : Merit-cum-means and state scholarship applicants must upload income and bonafide certificates.
+
+[N030] Campus Vehicle Parking Sticker Policy
+  Category    : Administration | Priority: Medium | Status: EXPIRED
+  Dates       : 06-11-2026 -> 21-11-2026
+  Description : Two-wheeler and four-wheeler RFID windshield decals are mandatory for entry past Gate 2 starting next month.
+
+[N031] Biometric Attendance System Calibration
+  Category    : Administration | Priority: Low | Status: EXPIRED
+  Dates       : 27-10-2026 -> 07-11-2026
+  Description : Department kiosks will undergo firmware calibration; manual register sign-in remains active during lunch hours.
+
+[N032] Winter Recess & Vacation Schedule
+  Category    : Holiday | Priority: Low | Status: UPCOMING
+  Dates       : 16-12-2026 -> 30-12-2026
+  Description : Campus administrative offices operate with skeleton staff while regular classes pause for the winter recess.
+
+[N033] Founder's Day Campus Holiday
+  Category    : Holiday | Priority: Low | Status: UPCOMING
+  Dates       : 04-12-2026 -> 05-12-2026
+  Description : All academic classes and laboratories will remain closed on account of Founder's Day celebrations.
+
+[N034] Regional Harvest Festival Holiday
+  Category    : Holiday | Priority: Low | Status: EXPIRED
+  Dates       : 02-11-2026 -> 03-11-2026
+  Description : University remains closed for the festival holiday; central library will run on Sunday hours.
+
+[N035] Republic Day Preparation Rehearsal
+  Category    : Holiday | Priority: Medium | Status: UPCOMING
+  Dates       : 26-12-2026 -> 27-12-2026
+  Description : NCC cadets and student volunteers assemble at the parade ground; afternoon classes suspended.
+
+[N036] Annual Blood Donation & Health Camp
+  Category    : General | Priority: Medium | Status: ACTIVE
+  Dates       : 24-11-2026 -> 03-12-2026
+  Description : Medical Center in association with Red Cross organizes a voluntary blood donation and vision screening camp.
+
+[N037] Lost & Found Desk Inventory
+  Category    : General | Priority: Low | Status: ACTIVE
+  Dates       : 17-11-2026 -> 11-12-2026
+  Description : Unclaimed calculators, water bottles, and notebooks found in Lecture Complex can be claimed with valid ID.
+
+[N038] Campus Shuttle Bus Revised Timings
+  Category    : General | Priority: Medium | Status: ACTIVE
+  Dates       : 21-11-2026 -> 15-12-2026
+  Description : Morning shuttle frequency from City Junction to Main Campus increased to every 15 minutes during exam weeks.
+
+[N039] Plastic-Free Green Campus Pledge
+  Category    : General | Priority: Low | Status: ACTIVE
+  Dates       : 11-11-2026 -> 26-12-2026
+  Description : Refillable water stations installed outside all academic wings. Single-use plastic bottles discouraged on campus.
+
+[N040] Fire Safety & Evacuation Drill
+  Category    : General | Priority: High | Status: EXPIRED
+  Dates       : 07-11-2026 -> 16-11-2026
+  Description : Mandatory safety awareness and mock evacuation exercise for Science Block labs at 11:00 AM.
+
+========================================================================
+End of Report | Notice Board Organizer

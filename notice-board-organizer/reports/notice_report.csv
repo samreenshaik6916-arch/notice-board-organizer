@@ -1,0 +1,41 @@
+Notice ID,Title,Description,Category,Notice Date,Expiry Date,Priority,Status
+N001,Mid Semester Examination,Mid semester examinations for B.Tech and M.Tech programs will begin from Monday in Main Academic Block halls A1-A8.,Examination,21-11-2026,01-12-2026,High,ACTIVE
+N002,End Semester Practical Schedule,Department laboratory practical and viva-voce timetable has been released. Report 20 minutes before your slot with lab records.,Examination,23-11-2026,28-11-2026,Critical,ACTIVE
+N003,Hall Ticket Download Window,Students must download and verify their signed examination admit cards from the student portal before the deadline.,Examination,19-11-2026,27-11-2026,Critical,ACTIVE
+N004,Revaluation & Answer Script Review,Applications for supplementary paper revaluation and photocopy requests are open at the Examination Cell counter.,Examination,30-11-2026,14-12-2026,Medium,UPCOMING
+N005,Supplementary Exam Fee Submission,Last date for submitting backlog and supplementary examination registration fees without late penalty.,Examination,04-11-2026,18-11-2026,High,EXPIRED
+N006,Internal Assessment Marks Verification,Faculty advisors have published internal continuous evaluation scores. Discrepancies must be reported before final locking.,Examination,08-11-2026,22-11-2026,Medium,EXPIRED
+N007,Spring Semester Course Registration,Online elective and core course registration portal opens for all continuing undergraduate and postgraduate cohorts.,Academic,01-12-2026,16-12-2026,High,UPCOMING
+N008,Project Phase-I Synopsis Submission,Final year teams must submit signed two-page capstone project synopses to their respective department coordinators.,Academic,22-11-2026,29-11-2026,High,ACTIVE
+N009,Central Library Extended Study Hours,Central Library reading halls will remain open until 11:30 PM on weekdays and Saturdays throughout the assessment period.,Academic,16-11-2026,10-12-2026,Low,ACTIVE
+N010,Guest Lecture on Edge AI Systems,Department of Computer Science hosts Dr. Kavita Rao for a technical seminar on low-power neural inference in Auditorium B.,Academic,28-11-2026,05-12-2026,Medium,UPCOMING
+N011,Attendance Shortage Condonation Notice,Students with 65%-74% attendance due to medical reasons must submit supporting hospital certificates to the Dean Academic office.,Academic,20-11-2026,02-12-2026,Critical,ACTIVE
+N012,Research Paper Writing Workshop,Two-day hands-on LaTeX and IEEE citation formatting workshop for postgraduate scholars and final-year honors students.,Academic,06-12-2026,12-12-2026,Low,UPCOMING
+N013,Academic Calendar Orientation Briefing,First-year induction and department curriculum walkthrough completed in Seminar Hall 1.,Academic,22-10-2026,01-11-2026,Medium,EXPIRED
+N014,Campus Placement Drive: NovaTech,"NovaTech Systems is hiring Software Engineer trainees (2027 batch). Eligible CSE, IT, and ECE students must register online.",Placement,24-11-2026,04-12-2026,Critical,ACTIVE
+N015,Resume Review & Mock Interview Clinic,Training & Placement Cell is conducting one-on-one portfolio and DSA mock interviews with alumni mentors.,Placement,25-11-2026,07-12-2026,High,ACTIVE
+N016,Summer Internship Stipend Program,Applications invited for 10-week industrial R&D internships at partner cloud and semiconductor labs.,Placement,29-11-2026,20-12-2026,High,UPCOMING
+N017,Aptitude Assessment Readiness Test,Mandatory diagnostic quantitative and verbal reasoning test for pre-final year placement pool students.,Placement,12-11-2026,24-11-2026,Medium,EXPIRED
+N018,Pre-Placement Talk: FinCore Analytics,"Corporate briefing on Data Analyst and Quantitative Developer roles, compensation structure, and selection rounds.",Placement,03-12-2026,11-12-2026,Medium,UPCOMING
+N019,LinkedIn & GitHub Portfolio Audit,Career services team will review technical project repositories and documentation standards.,Placement,29-10-2026,11-11-2026,Low,EXPIRED
+N020,Annual TechFest CodeSprint 2026,24-hour campus hackathon and hardware expo at the Innovation Pavilion. Teams of 2 to 4 members may register.,Events,22-11-2026,08-12-2026,High,ACTIVE
+N021,Inter-Departmental Sports Meet,"Registrations open for athletics, badminton, chess, and football tournaments at the University Sports Complex.",Events,02-12-2026,18-12-2026,Medium,UPCOMING
+N022,Cultural Evening & Music Showcase,"Auditions for classical, contemporary band, and theater clubs ahead of the winter cultural gala.",Events,27-11-2026,06-12-2026,Low,UPCOMING
+N023,Open Source Contribution Day,"Campus developer club workshop covering Git workflows, issue triage, and first pull requests.",Events,10-11-2026,20-11-2026,Low,EXPIRED
+N024,Robotics Club Drone Demo,Live autonomous quadcopter navigation trial on the central quadrangle lawn at 4:30 PM.,Events,24-11-2026,28-11-2026,Medium,ACTIVE
+N025,Alumni Homecoming Panel,"Distinguished graduates share career lessons across product engineering, civil services, and startups.",Events,10-12-2026,24-12-2026,Medium,UPCOMING
+N026,Campus ID Card Smart Renewal,Students and staff with damaged or older NFC badges must visit the Admin Block Ground Floor desk for free replacement.,Administration,18-11-2026,06-12-2026,Medium,ACTIVE
+N027,Hostel Wi-Fi Infrastructure Upgrade,Scheduled fiber router maintenance across Hostels B and C from 1:00 AM to 4:00 AM. Brief connectivity drops expected.,Administration,25-11-2026,27-11-2026,High,ACTIVE
+N028,Tuition & Hostel Fee Payment Portal,Even-semester fee payment window via NEFT/UPI challan is active. Retain transaction receipts for verification.,Administration,28-11-2026,21-12-2026,Critical,UPCOMING
+N029,Scholarship Document Verification,Merit-cum-means and state scholarship applicants must upload income and bonafide certificates.,Administration,14-11-2026,30-11-2026,High,ACTIVE
+N030,Campus Vehicle Parking Sticker Policy,Two-wheeler and four-wheeler RFID windshield decals are mandatory for entry past Gate 2 starting next month.,Administration,06-11-2026,21-11-2026,Medium,EXPIRED
+N031,Biometric Attendance System Calibration,Department kiosks will undergo firmware calibration; manual register sign-in remains active during lunch hours.,Administration,27-10-2026,07-11-2026,Low,EXPIRED
+N032,Winter Recess & Vacation Schedule,Campus administrative offices operate with skeleton staff while regular classes pause for the winter recess.,Holiday,16-12-2026,30-12-2026,Low,UPCOMING
+N033,Founder's Day Campus Holiday,All academic classes and laboratories will remain closed on account of Founder's Day celebrations.,Holiday,04-12-2026,05-12-2026,Low,UPCOMING
+N034,Regional Harvest Festival Holiday,University remains closed for the festival holiday; central library will run on Sunday hours.,Holiday,02-11-2026,03-11-2026,Low,EXPIRED
+N035,Republic Day Preparation Rehearsal,NCC cadets and student volunteers assemble at the parade ground; afternoon classes suspended.,Holiday,26-12-2026,27-12-2026,Medium,UPCOMING
+N036,Annual Blood Donation & Health Camp,Medical Center in association with Red Cross organizes a voluntary blood donation and vision screening camp.,General,24-11-2026,03-12-2026,Medium,ACTIVE
+N037,Lost & Found Desk Inventory,"Unclaimed calculators, water bottles, and notebooks found in Lecture Complex can be claimed with valid ID.",General,17-11-2026,11-12-2026,Low,ACTIVE
+N038,Campus Shuttle Bus Revised Timings,Morning shuttle frequency from City Junction to Main Campus increased to every 15 minutes during exam weeks.,General,21-11-2026,15-12-2026,Medium,ACTIVE
+N039,Plastic-Free Green Campus Pledge,Refillable water stations installed outside all academic wings. Single-use plastic bottles discouraged on campus.,General,11-11-2026,26-12-2026,Low,ACTIVE
+N040,Fire Safety & Evacuation Drill,Mandatory safety awareness and mock evacuation exercise for Science Block labs at 11:00 AM.,General,07-11-2026,16-11-2026,High,EXPIRED

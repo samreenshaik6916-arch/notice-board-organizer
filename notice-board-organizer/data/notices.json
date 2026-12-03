@@ -1,0 +1,402 @@
+[
+  {
+    "Notice ID": "N001",
+    "Title": "Mid Semester Examination",
+    "Description": "Mid semester examinations for B.Tech and M.Tech programs will begin from Monday in Main Academic Block halls A1-A8.",
+    "Category": "Examination",
+    "Notice Date": "21-11-2026",
+    "Expiry Date": "01-12-2026",
+    "Priority": "High",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N002",
+    "Title": "End Semester Practical Schedule",
+    "Description": "Department laboratory practical and viva-voce timetable has been released. Report 20 minutes before your slot with lab records.",
+    "Category": "Examination",
+    "Notice Date": "23-11-2026",
+    "Expiry Date": "28-11-2026",
+    "Priority": "Critical",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N003",
+    "Title": "Hall Ticket Download Window",
+    "Description": "Students must download and verify their signed examination admit cards from the student portal before the deadline.",
+    "Category": "Examination",
+    "Notice Date": "19-11-2026",
+    "Expiry Date": "27-11-2026",
+    "Priority": "Critical",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N004",
+    "Title": "Revaluation & Answer Script Review",
+    "Description": "Applications for supplementary paper revaluation and photocopy requests are open at the Examination Cell counter.",
+    "Category": "Examination",
+    "Notice Date": "30-11-2026",
+    "Expiry Date": "14-12-2026",
+    "Priority": "Medium",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N005",
+    "Title": "Supplementary Exam Fee Submission",
+    "Description": "Last date for submitting backlog and supplementary examination registration fees without late penalty.",
+    "Category": "Examination",
+    "Notice Date": "04-11-2026",
+    "Expiry Date": "18-11-2026",
+    "Priority": "High",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N006",
+    "Title": "Internal Assessment Marks Verification",
+    "Description": "Faculty advisors have published internal continuous evaluation scores. Discrepancies must be reported before final locking.",
+    "Category": "Examination",
+    "Notice Date": "08-11-2026",
+    "Expiry Date": "22-11-2026",
+    "Priority": "Medium",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N007",
+    "Title": "Spring Semester Course Registration",
+    "Description": "Online elective and core course registration portal opens for all continuing undergraduate and postgraduate cohorts.",
+    "Category": "Academic",
+    "Notice Date": "01-12-2026",
+    "Expiry Date": "16-12-2026",
+    "Priority": "High",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N008",
+    "Title": "Project Phase-I Synopsis Submission",
+    "Description": "Final year teams must submit signed two-page capstone project synopses to their respective department coordinators.",
+    "Category": "Academic",
+    "Notice Date": "22-11-2026",
+    "Expiry Date": "29-11-2026",
+    "Priority": "High",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N009",
+    "Title": "Central Library Extended Study Hours",
+    "Description": "Central Library reading halls will remain open until 11:30 PM on weekdays and Saturdays throughout the assessment period.",
+    "Category": "Academic",
+    "Notice Date": "16-11-2026",
+    "Expiry Date": "10-12-2026",
+    "Priority": "Low",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N010",
+    "Title": "Guest Lecture on Edge AI Systems",
+    "Description": "Department of Computer Science hosts Dr. Kavita Rao for a technical seminar on low-power neural inference in Auditorium B.",
+    "Category": "Academic",
+    "Notice Date": "28-11-2026",
+    "Expiry Date": "05-12-2026",
+    "Priority": "Medium",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N011",
+    "Title": "Attendance Shortage Condonation Notice",
+    "Description": "Students with 65%-74% attendance due to medical reasons must submit supporting hospital certificates to the Dean Academic office.",
+    "Category": "Academic",
+    "Notice Date": "20-11-2026",
+    "Expiry Date": "02-12-2026",
+    "Priority": "Critical",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N012",
+    "Title": "Research Paper Writing Workshop",
+    "Description": "Two-day hands-on LaTeX and IEEE citation formatting workshop for postgraduate scholars and final-year honors students.",
+    "Category": "Academic",
+    "Notice Date": "06-12-2026",
+    "Expiry Date": "12-12-2026",
+    "Priority": "Low",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N013",
+    "Title": "Academic Calendar Orientation Briefing",
+    "Description": "First-year induction and department curriculum walkthrough completed in Seminar Hall 1.",
+    "Category": "Academic",
+    "Notice Date": "22-10-2026",
+    "Expiry Date": "01-11-2026",
+    "Priority": "Medium",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N014",
+    "Title": "Campus Placement Drive: NovaTech",
+    "Description": "NovaTech Systems is hiring Software Engineer trainees (2027 batch). Eligible CSE, IT, and ECE students must register online.",
+    "Category": "Placement",
+    "Notice Date": "24-11-2026",
+    "Expiry Date": "04-12-2026",
+    "Priority": "Critical",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N015",
+    "Title": "Resume Review & Mock Interview Clinic",
+    "Description": "Training & Placement Cell is conducting one-on-one portfolio and DSA mock interviews with alumni mentors.",
+    "Category": "Placement",
+    "Notice Date": "25-11-2026",
+    "Expiry Date": "07-12-2026",
+    "Priority": "High",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N016",
+    "Title": "Summer Internship Stipend Program",
+    "Description": "Applications invited for 10-week industrial R&D internships at partner cloud and semiconductor labs.",
+    "Category": "Placement",
+    "Notice Date": "29-11-2026",
+    "Expiry Date": "20-12-2026",
+    "Priority": "High",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N017",
+    "Title": "Aptitude Assessment Readiness Test",
+    "Description": "Mandatory diagnostic quantitative and verbal reasoning test for pre-final year placement pool students.",
+    "Category": "Placement",
+    "Notice Date": "12-11-2026",
+    "Expiry Date": "24-11-2026",
+    "Priority": "Medium",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N018",
+    "Title": "Pre-Placement Talk: FinCore Analytics",
+    "Description": "Corporate briefing on Data Analyst and Quantitative Developer roles, compensation structure, and selection rounds.",
+    "Category": "Placement",
+    "Notice Date": "03-12-2026",
+    "Expiry Date": "11-12-2026",
+    "Priority": "Medium",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N019",
+    "Title": "LinkedIn & GitHub Portfolio Audit",
+    "Description": "Career services team will review technical project repositories and documentation standards.",
+    "Category": "Placement",
+    "Notice Date": "29-10-2026",
+    "Expiry Date": "11-11-2026",
+    "Priority": "Low",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N020",
+    "Title": "Annual TechFest CodeSprint 2026",
+    "Description": "24-hour campus hackathon and hardware expo at the Innovation Pavilion. Teams of 2 to 4 members may register.",
+    "Category": "Events",
+    "Notice Date": "22-11-2026",
+    "Expiry Date": "08-12-2026",
+    "Priority": "High",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N021",
+    "Title": "Inter-Departmental Sports Meet",
+    "Description": "Registrations open for athletics, badminton, chess, and football tournaments at the University Sports Complex.",
+    "Category": "Events",
+    "Notice Date": "02-12-2026",
+    "Expiry Date": "18-12-2026",
+    "Priority": "Medium",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N022",
+    "Title": "Cultural Evening & Music Showcase",
+    "Description": "Auditions for classical, contemporary band, and theater clubs ahead of the winter cultural gala.",
+    "Category": "Events",
+    "Notice Date": "27-11-2026",
+    "Expiry Date": "06-12-2026",
+    "Priority": "Low",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N023",
+    "Title": "Open Source Contribution Day",
+    "Description": "Campus developer club workshop covering Git workflows, issue triage, and first pull requests.",
+    "Category": "Events",
+    "Notice Date": "10-11-2026",
+    "Expiry Date": "20-11-2026",
+    "Priority": "Low",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N024",
+    "Title": "Robotics Club Drone Demo",
+    "Description": "Live autonomous quadcopter navigation trial on the central quadrangle lawn at 4:30 PM.",
+    "Category": "Events",
+    "Notice Date": "24-11-2026",
+    "Expiry Date": "28-11-2026",
+    "Priority": "Medium",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N025",
+    "Title": "Alumni Homecoming Panel",
+    "Description": "Distinguished graduates share career lessons across product engineering, civil services, and startups.",
+    "Category": "Events",
+    "Notice Date": "10-12-2026",
+    "Expiry Date": "24-12-2026",
+    "Priority": "Medium",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N026",
+    "Title": "Campus ID Card Smart Renewal",
+    "Description": "Students and staff with damaged or older NFC badges must visit the Admin Block Ground Floor desk for free replacement.",
+    "Category": "Administration",
+    "Notice Date": "18-11-2026",
+    "Expiry Date": "06-12-2026",
+    "Priority": "Medium",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N027",
+    "Title": "Hostel Wi-Fi Infrastructure Upgrade",
+    "Description": "Scheduled fiber router maintenance across Hostels B and C from 1:00 AM to 4:00 AM. Brief connectivity drops expected.",
+    "Category": "Administration",
+    "Notice Date": "25-11-2026",
+    "Expiry Date": "27-11-2026",
+    "Priority": "High",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N028",
+    "Title": "Tuition & Hostel Fee Payment Portal",
+    "Description": "Even-semester fee payment window via NEFT/UPI challan is active. Retain transaction receipts for verification.",
+    "Category": "Administration",
+    "Notice Date": "28-11-2026",
+    "Expiry Date": "21-12-2026",
+    "Priority": "Critical",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N029",
+    "Title": "Scholarship Document Verification",
+    "Description": "Merit-cum-means and state scholarship applicants must upload income and bonafide certificates.",
+    "Category": "Administration",
+    "Notice Date": "14-11-2026",
+    "Expiry Date": "30-11-2026",
+    "Priority": "High",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N030",
+    "Title": "Campus Vehicle Parking Sticker Policy",
+    "Description": "Two-wheeler and four-wheeler RFID windshield decals are mandatory for entry past Gate 2 starting next month.",
+    "Category": "Administration",
+    "Notice Date": "06-11-2026",
+    "Expiry Date": "21-11-2026",
+    "Priority": "Medium",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N031",
+    "Title": "Biometric Attendance System Calibration",
+    "Description": "Department kiosks will undergo firmware calibration; manual register sign-in remains active during lunch hours.",
+    "Category": "Administration",
+    "Notice Date": "27-10-2026",
+    "Expiry Date": "07-11-2026",
+    "Priority": "Low",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N032",
+    "Title": "Winter Recess & Vacation Schedule",
+    "Description": "Campus administrative offices operate with skeleton staff while regular classes pause for the winter recess.",
+    "Category": "Holiday",
+    "Notice Date": "16-12-2026",
+    "Expiry Date": "30-12-2026",
+    "Priority": "Low",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N033",
+    "Title": "Founder's Day Campus Holiday",
+    "Description": "All academic classes and laboratories will remain closed on account of Founder's Day celebrations.",
+    "Category": "Holiday",
+    "Notice Date": "04-12-2026",
+    "Expiry Date": "05-12-2026",
+    "Priority": "Low",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N034",
+    "Title": "Regional Harvest Festival Holiday",
+    "Description": "University remains closed for the festival holiday; central library will run on Sunday hours.",
+    "Category": "Holiday",
+    "Notice Date": "02-11-2026",
+    "Expiry Date": "03-11-2026",
+    "Priority": "Low",
+    "Status": "EXPIRED"
+  },
+  {
+    "Notice ID": "N035",
+    "Title": "Republic Day Preparation Rehearsal",
+    "Description": "NCC cadets and student volunteers assemble at the parade ground; afternoon classes suspended.",
+    "Category": "Holiday",
+    "Notice Date": "26-12-2026",
+    "Expiry Date": "27-12-2026",
+    "Priority": "Medium",
+    "Status": "UPCOMING"
+  },
+  {
+    "Notice ID": "N036",
+    "Title": "Annual Blood Donation & Health Camp",
+    "Description": "Medical Center in association with Red Cross organizes a voluntary blood donation and vision screening camp.",
+    "Category": "General",
+    "Notice Date": "24-11-2026",
+    "Expiry Date": "03-12-2026",
+    "Priority": "Medium",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N037",
+    "Title": "Lost & Found Desk Inventory",
+    "Description": "Unclaimed calculators, water bottles, and notebooks found in Lecture Complex can be claimed with valid ID.",
+    "Category": "General",
+    "Notice Date": "17-11-2026",
+    "Expiry Date": "11-12-2026",
+    "Priority": "Low",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N038",
+    "Title": "Campus Shuttle Bus Revised Timings",
+    "Description": "Morning shuttle frequency from City Junction to Main Campus increased to every 15 minutes during exam weeks.",
+    "Category": "General",
+    "Notice Date": "21-11-2026",
+    "Expiry Date": "15-12-2026",
+    "Priority": "Medium",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N039",
+    "Title": "Plastic-Free Green Campus Pledge",
+    "Description": "Refillable water stations installed outside all academic wings. Single-use plastic bottles discouraged on campus.",
+    "Category": "General",
+    "Notice Date": "11-11-2026",
+    "Expiry Date": "26-12-2026",
+    "Priority": "Low",
+    "Status": "ACTIVE"
+  },
+  {
+    "Notice ID": "N040",
+    "Title": "Fire Safety & Evacuation Drill",
+    "Description": "Mandatory safety awareness and mock evacuation exercise for Science Block labs at 11:00 AM.",
+    "Category": "General",
+    "Notice Date": "07-11-2026",
+    "Expiry Date": "16-11-2026",
+    "Priority": "High",
+    "Status": "EXPIRED"
+  }
+]

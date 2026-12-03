@@ -1,0 +1,199 @@
+================================================================================
+                        PROJECT DOCUMENTATION
+            NOTICE BOARD ORGANIZER — SMART LOCAL NOTICE MANAGEMENT SYSTEM
+================================================================================
+
+1. PROJECT TITLE
+----------------
+NOTICE BOARD ORGANIZER (Smart Local Notice Management System)
+
+2. PROBLEM STATEMENT
+--------------------
+In colleges and campus administration offices, official notices regarding
+examinations, academic deadlines, placements, events, and holidays are often
+scattered across paper bulletin boards, messaging groups, and unindexed files.
+Because expired announcements remain posted alongside upcoming deadlines,
+students miss time-sensitive notices and administrators lack a reliable way
+to search, audit, track expiring announcements, or generate summary reports.
+
+3. OBJECTIVE
+------------
+- Build a beginner-friendly, offline-first Python application to manage campus
+  notices centrally.
+- Automate notice lifecycle status tracking (UPCOMING, ACTIVE, EXPIRED) using
+  date comparison logic.
+- Enforce strict input validation so invalid dates or blank entries never crash
+  the system.
+- Provide an intuitive, modern Streamlit dashboard alongside terminal support.
+- Enable real-time search, multi-filter querying, analytics visualization,
+  warning alerts, and multi-format report exports.
+
+4. PROPOSED SOLUTION
+--------------------
+Notice Board Organizer uses a modular Python architecture separating storage
+(database.py), validation/business logic (utils.py), statistical visualization
+(analytics.py), report generation (export.py), and presentation (app.py and
+cli.py). All notice records are persisted locally in dual CSV and JSON files so
+the system operates completely offline without requiring an external database
+server or internet connection.
+
+5. FEATURES
+-----------
+- Sequential automatic Notice ID generation (N001, N002, ...).
+- Automatic status calculation (UPCOMING, ACTIVE, EXPIRED) from Notice Date
+  and Expiry Date relative to the system date.
+- Defensive DD-MM-YYYY date parsing and validation.
+- Full CRUD workflow (Create, Read, Update, Delete with confirmation).
+- Multi-attribute Search & Filter (Keyword, Category, Priority, Status, Date).
+- Automated Warning System (expiring within 3 days, expired, critical/high
+  priority, and anomalous data alerts).
+- Dark navy and cyan Streamlit dashboard with live metrics and Matplotlib charts.
+- Multi-format exports: CSV, JSON, Plain Text (.txt), and Markdown (.md).
+- Non-destructive Demo Data loader with 40 realistic campus records.
+
+6. TECHNOLOGIES USED
+--------------------
+- Language          : Python 3.10+
+- Web GUI Framework : Streamlit
+- Data Handling     : Pandas, Python csv & json modules
+- Charts            : Matplotlib
+- Standard Library  : datetime, pathlib, re, io, collections, unittest
+
+7. SYSTEM REQUIREMENTS
+----------------------
+Hardware Requirements:
+- Processor : Intel Core i3 / AMD Ryzen 3 or higher
+- RAM       : 4 GB minimum (8 GB recommended)
+- Storage   : 200 MB free disk space
+
+Software Requirements:
+- Operating System : Windows 10/11, macOS, or Linux
+- Python Version   : Python 3.10 or higher
+- Browser          : Chrome, Edge, Firefox, or Safari (for Streamlit UI)
+
+8. PROJECT STRUCTURE
+--------------------
+notice-board-organizer/
+├── .streamlit/config.toml      Dark navy & cyan Streamlit theme configuration
+├── data/
+│   ├── notices.csv             Primary structured CSV dataset
+│   └── notices.json            Synchronized JSON backup dataset
+├── reports/
+│   ├── notice_report.csv       Exported CSV report
+│   ├── notice_report.json      Exported JSON report
+│   ├── notice_report.md        Exported Markdown summary report
+│   └── notice_report.txt       Exported Plain-Text summary report
+├── tests/
+│   └── test_notice_board.py    Automated unit test suite
+├── analytics.py                Statistics & Matplotlib chart generators
+├── app.py                      Streamlit graphical web interface
+├── cli.py                      Interactive terminal interface
+├── database.py                 CSV/JSON persistence, recovery & CRUD operations
+├── export.py                   CSV, JSON, TXT, and MD report generation
+├── utils.py                    Validation, date logic, search, filter, warnings
+├── requirements.txt            Minimal Python package dependencies
+├── README.md                   Setup and usage instructions
+└── Project_Documentation.txt   Complete academic documentation
+
+9. WORKING PRINCIPLE
+--------------------
+On startup, app.py calls load_notices() from database.py. Storage initialization
+checks data/notices.csv and data/notices.json; if neither exists, 40 sample
+notices are created cleanly. Every loaded notice has its status recalculated
+dynamically by calculate_status() in utils.py based on today's date:
+- Today < Notice Date              -> UPCOMING
+- Notice Date <= Today <= Expiry   -> ACTIVE
+- Today > Expiry Date              -> EXPIRED
+All additions, edits, and deletions validate inputs first and immediately write
+updated records to both CSV and JSON files.
+
+10. DATA STORAGE
+----------------
+- Primary File : data/notices.csv (UTF-8 CSV with strict header schema)
+- Backup File  : data/notices.json (pretty-printed UTF-8 JSON array)
+If notices.csv is accidentally deleted or corrupted, initialize_storage()
+automatically recovers records from notices.json. If both files are corrupted,
+the system catches JSONDecodeError/csv.Error gracefully, initializes an empty
+dataset, and displays a friendly warning without crashing.
+
+11. INPUT VALIDATION
+--------------------
+Centralized in validate_notice() inside utils.py:
+- Rejects blank titles or descriptions and enforces minimum/maximum lengths.
+- Rejects invalid control characters or HTML angle brackets in titles.
+- Validates Category against the 7 allowed campus categories.
+- Validates Priority against Low, Medium, High, and Critical.
+- Enforces strict DD-MM-YYYY date formatting using datetime.strptime().
+- Prevents Expiry Date earlier than Notice Date.
+- Prevents duplicate Notice IDs during notice creation.
+
+12. SEARCH AND FILTERING
+------------------------
+- search_notices() performs case-insensitive substring matching across Notice ID,
+  Title, Description, and Category.
+- filter_notices() filters results by Category, Priority, Status, and optional
+  Notice Date start/end range, allowing combined search + filter queries.
+
+13. ANALYTICS
+-------------
+analytics.py calculates live counts for Total, Active, Upcoming, Expired,
+Expiring Soon, Category counts, Priority counts, and Monthly publication
+counts. Matplotlib generates four dark-themed charts:
+1. Notice Status Distribution (Donut Chart)
+2. Notices by Category (Vertical Bar Chart)
+3. Notices by Priority (Horizontal Bar Chart)
+4. Notices Published by Month (Line & Area Chart)
+
+14. WARNING SYSTEM
+------------------
+get_warnings() inspects all live records against the current date and flags:
+- Notices expiring within the next 3 days.
+- Critical-priority active or upcoming notices.
+- Already expired notices still in the archive.
+- High-priority active or upcoming notices.
+- Any records containing anomalous or invalid date ranges.
+
+15. REPORT GENERATION
+---------------------
+export.py builds real-time reports containing the project title, generation
+timestamp, summary counts, category & priority tables, and complete notice
+records. Users can save reports to reports/ or download CSV, JSON, TXT, and
+Markdown files directly via Streamlit download buttons.
+
+16. TESTING
+-----------
+Verified using Python's built-in unittest framework (tests/test_notice_board.py):
+- Valid notice creation & automatic ID generation
+- Blank title/description rejection
+- Invalid DD-MM-YYYY date rejection
+- Expiry before notice date rejection
+- Duplicate Notice ID rejection
+- Automatic UPCOMING / ACTIVE / EXPIRED status transitions
+- Keyword search and multi-attribute filtering
+- Notice editing with automatic status recalculation
+- Notice deletion & dual CSV/JSON persistence
+- Missing file initialization & corrupted CSV recovery from JSON backup
+- Empty dataset handling without crashes
+- Analytics accuracy, warning calculations, and report generation
+
+17. FUTURE ENHANCEMENTS
+-----------------------
+- Role-based administrator login and department-level permissions.
+- Automated email or SMS digest alerts for expiring critical notices.
+- Attachment support for PDF circulars and signed campus memos.
+- Multi-campus synchronization via optional cloud backup.
+
+18. CONCLUSION
+--------------
+Notice Board Organizer delivers a reliable, beginner-friendly, completely
+offline solution for campus notice administration. Its modular Python design,
+strong defensive validation, automated status lifecycle, live warnings, and
+interactive Streamlit dashboard make it practical for everyday campus workflows
+and clear academic demonstration.
+
+19. TEAM MEMBERS
+----------------
+- 26MVCSMR0251 — Shaik Mohammad Akram
+- 26MVCSMR0252 — Shaik Naima Samreen
+- 26MVCSMR0253 — Shivakoti Mohan
+================================================================================
